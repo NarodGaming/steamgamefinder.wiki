@@ -1,0 +1,24 @@
+# Get Steam install location (getSteamInstallLocation)
+
+## Arguments
+None
+
+## Possible Exceptions
+* `DirectoryNotFoundException`: Happens if Steam is not installed. Use `getIsSteamInstalled` first to prevent.
+* `SecurityException`: Could be caused by insufficient permissions. You'll need elevated privileges to check for their Steam install location.
+    * The exact reason of cause is because access was not granted to the registry. If this still happens with elevation, then your user has a particularly odd set-up.
+* `Exception`: Other exceptions possible but not qualified. Please open an issue with the stack trace & as much detail as possible.
+
+## Returns
+`string`: Steam install location.
+
+## Usage
+```c#
+string steamInstallPath = steamGameLocator.getSteamInstallLocation();
+```
+```vb
+Dim steamInstallPath as String = steamGameLocator.getSteamInstallLocation();
+```
+
+## Additional Notes
+This is only checked the _first_ time this function is run. The result is stored and then provided again on subsequent runs. This means if Steam is installed/uninstalled whilst your program is running, you won't receive a new response. You can initialise the object again to remedy this.
