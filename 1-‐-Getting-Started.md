@@ -30,3 +30,4 @@ You are now ready to begin locating steam games. Each function has a dedicated p
 * `getGameInfoByID`
 * `getGameInfoByName`
 * `getAllGames`
+* `indexSteamGames`
