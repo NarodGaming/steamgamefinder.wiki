@@ -1,5 +1,8 @@
 # Get Steam game information, by Steam App ID (getGameInfoByID)
 
+## Summary
+Searches for a specific installed game on Steam. If it's found, you get details about the game. If it isn't, or Steam isn't installed, you'll get an exception.
+
 ## Arguments
 * `string`: The Steam App ID of the game.
     * Use a site like [SteamDB](https://steamdb.info/apps/). You can also browse to the store page and find the ID at the end of the URL.
