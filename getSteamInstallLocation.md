@@ -1,5 +1,8 @@
 # Get Steam install location (getSteamInstallLocation)
 
+## Summary
+Checks where Steam is installed. You'll get an exception if Steam isn't installed.
+
 ## Arguments
 None
 
