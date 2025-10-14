@@ -1,5 +1,8 @@
 # Index installed Steam games (indexSteamGames)
 
+## Summary
+Indexes all Steam games installed on the system. This is run automatically when needed, so you only need to run this if you'd like to re-index, or pre-index before searching for games.
+
 ## Arguments
 None
 
