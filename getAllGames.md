@@ -1,5 +1,8 @@
 # Get all installed Steam games (getAllGames)
 
+## Summary
+Provides a list of all Steam games installed on the system. If there's no games installed, you'll instead get an empty list. If Steam isn't installed, you'll get an exception.
+
 ## Arguments
 None
 
