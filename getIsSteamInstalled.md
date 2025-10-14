@@ -1,5 +1,8 @@
 # Get is Steam installed (getIsSteamInstalled)
 
+## Summary
+Checks if Steam is installed.
+
 ## Arguments
 None
 
