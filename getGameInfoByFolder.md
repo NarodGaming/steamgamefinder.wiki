@@ -1,5 +1,8 @@
 # Get Steam game information, by name of install path folder (getGameInfoByFolder)
 
+## Summary
+Searches for a specific installed game on Steam. If it's found, you get details about the game. If it isn't, or Steam isn't installed, you'll get an exception.
+
 ## Arguments
 * `string`: The name of the folder used by the game.
     * As an example, Forza Horizon 5 is `ForzaHorizon5`, Wallpaper Engine is `wallpaper_engine` and Overwatch 2 is `Overwatch`. It's not consistent, so you need to check. You're probably better off using `getGameInfoByID` or `getGameInfoByName`.
