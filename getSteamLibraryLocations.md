@@ -1,5 +1,8 @@
 # Get Steam library locations (getSteamLibraryLocations)
 
+## Summary
+Gets all Steam library locations on the system, and returns them as a list. You'll get an exception if Steam isn't installed.
+
 ## Arguments
 None
 
