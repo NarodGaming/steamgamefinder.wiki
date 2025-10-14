@@ -1,5 +1,8 @@
 # Get Steam game information, by name of game (getGameInfoByName)
 
+## Summary
+Searches for a specific installed game on Steam. If it's found, you get details about the game. If it isn't, or Steam isn't installed, you'll get an exception.
+
 ## Arguments
 * `string`: The name of the game as shown on Steam
     * This can be changed by the devs at any point. For example, when a game leaves beta or is otherwise upgraded, like CS:GO to CS2.
