@@ -21,3 +21,7 @@ steamGameLocator.indexSteamGames(); // C#
 ```vb
 steamGameLocator.indexSteamGames() ' VB
 ```
+
+## Changelog
+* V2.1.0
+    * Introduced
