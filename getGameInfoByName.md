@@ -28,3 +28,7 @@ Dim gameInfo As GameStruct = steamGameLocator.getGameInfoByFolder("Overwatch 2")
 
 ## Additional Notes
 If no indexing has taken place before this function is run, it will first run before giving you a response. Therefore, your first run may be substantially slower than function calls afterwards. You can re-index at any point by running `indexSteamGames`, noting the limitations behind `getSteamLibraryLocations`. You may be better off re-initialising the object.
+
+## Changelog
+* V2.1.0
+    * Introduced
