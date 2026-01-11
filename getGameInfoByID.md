@@ -10,6 +10,10 @@ Searches for a specific installed game on Steam. If it's found, you get details 
 ## Changes with options
 **This section only applies to V2.2.0+**
 
+Memory Settings - _no effect if Should Index Library is false_
+* **Partial**: `indexSteamGames` is called on every function run, checking all installed Steam games again.
+* **None**: Same as Partial.
+
 Suppress Exceptions:
 * **True**: `DirectoryNotFoundException` and `InvalidOperationException` are no longer thrown. Instead, a blank `GameStruct is returned.`
 
