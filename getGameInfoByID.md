@@ -11,7 +11,7 @@ Searches for a specific installed game on Steam. If it's found, you get details 
 **This section only applies to V2.2.0+**
 
 Suppress Exceptions:
-* **False**: `DirectoryNotFoundException` and `InvalidOperationException` are no longer thrown. Instead, a blank `GameStruct is returned.`
+* **True**: `DirectoryNotFoundException` and `InvalidOperationException` are no longer thrown. Instead, a blank `GameStruct is returned.`
 
 ## Possible Exceptions
 _Earlier versions of documentation used to show exceptions possible in the stack trace from other functions. This has been removed and instead replaced by the relevant functions you should check._
