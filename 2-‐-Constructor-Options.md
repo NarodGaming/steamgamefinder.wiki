@@ -4,11 +4,13 @@
 
 There's a couple of options you can manually set to change the functionality of the library to better suit your requirements, these are listed below, along with how they impact the various functions.
 
-The regular settings are recommend for ease of use. The regular options will be set when you don't manually set any options. These are:
+The regular settings are designed for backwards compatibility. These are:
 
 * **Memory Settings**: Full
-* **Suppress Exceptions**: False
+* **Suppress Exceptions**: False -  _You should set this to `true` yourself. See [[3 ‐ Future Changes]]_
 * **Should Index Library**: True
+
+**It is recommended you actually change `Suppress Exceptions` to `true`**
 
 ## Example of options set in configurator
 
