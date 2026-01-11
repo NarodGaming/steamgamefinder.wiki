@@ -31,7 +31,7 @@ Dim steamInstalled As Boolean = steamGameLocator.getIsSteamInstalled() ' VB
 ```
 
 ## Additional Notes
-This is only checked the _first_ time this function is run. The result is stored and then provided again on subsequent runs. This means if Steam is installed/uninstalled whilst your program is running, you won't receive a new response. You can initialise the object again to remedy this.
+None
 
 ## Changelog
 * V2.2.0
