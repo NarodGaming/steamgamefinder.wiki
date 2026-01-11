@@ -10,12 +10,12 @@ None
 
 **This section only applies to V2.2.0+**
 
-Should Index Library
-* **False**: This function will always return `InvalidOperationException`, as it isn't possible to fetch all the games without indexing them.
-
 Memory Settings
 * **Partial**: Games will be re-scanned every time this function is run.
 * **None**: Same as Partial.
+
+Should Index Library
+* **False**: This function will always return `InvalidOperationException`, as it isn't possible to fetch all the games without indexing them.
 
 ## Possible Exceptions
 _Earlier versions of documentation used to show exceptions possible in the stack trace from other functions. This has been removed and instead replaced by the relevant functions you should check._
