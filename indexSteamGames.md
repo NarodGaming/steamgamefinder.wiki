@@ -37,6 +37,9 @@ steamGameLocator.indexSteamGames(); // C#
 steamGameLocator.indexSteamGames() ' VB
 ```
 
+## Additional Notes
+None
+
 ## Changelog
 * V2.2.0
     * Added options
