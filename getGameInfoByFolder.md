@@ -12,7 +12,7 @@ Searches for a specific installed game on Steam. If it's found, you get details 
 **This section only applies to V2.2.0+**
 
 Suppress Exceptions
-* **False**: `DirectoryNotFoundException` and `InvalidOperationException` are no longer thrown. Instead, a blank `GameStruct` is returned.
+* **True**: `DirectoryNotFoundException` and `InvalidOperationException` are no longer thrown. Instead, a blank `GameStruct` is returned.
 
 Should Index Library
 * **False**: Any `GameStruct` returned will not return `steamGameID`, because there's no way to know the ID without indexing.
