@@ -10,8 +10,9 @@ Searches for a specific installed game on Steam. If it's found, you get details 
 ## Changes with options
 
 **This section only applies to V2.2.0+**
+
 Suppress Exceptions
-* **False**: `DirectoryNotFoundException` is no longer thrown. Instead, a blank `GameStruct` is returned.
+* **True**: `DirectoryNotFoundException` is no longer thrown. Instead, a blank `GameStruct` is returned.
 
 Should Index Library
 * **False**: This function will always return `InvalidOperationException`, as this function is no longer possible.
