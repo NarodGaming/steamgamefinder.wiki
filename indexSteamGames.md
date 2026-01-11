@@ -6,10 +6,21 @@ Indexes all Steam games installed on the system. This is run automatically when 
 ## Arguments
 None
 
+## Changes with options
+**This section only applies to V2.2.0+**
+
+Suppress Exceptions
+* **True**: `InvalidOperationException` is no longer thrown. Instead, the list of indexed games will be empty.
+
+Should Index Library
+* **False**: This function instantly returns without doing anything.
+
 ## Possible Exceptions
-* `DirectoryNotFoundException`: See `getSteamLibraryLocations`
-* `SecurityException`: See `getSteamLibraryLocations`
-* `Exception`: Generic exceptions could be caused by `getSteamLibraryLocations` or something else. Open an issue with the stack trace & extra details.
+_Earlier versions of documentation used to show exceptions possible in the stack trace from other functions. This has been removed and instead replaced by the relevant functions you should check._
+
+* `InvalidOperationException`: There's no Steam libraries on the system to scan.
+
+See also [[getSteamLibraryLocations]]
 
 ## Returns
 None
@@ -23,5 +34,7 @@ steamGameLocator.indexSteamGames() ' VB
 ```
 
 ## Changelog
+* V2.2.0
+    * Added options
 * V2.1.0
     * Introduced
