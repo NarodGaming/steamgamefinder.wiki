@@ -9,6 +9,10 @@ None
 ## Changes with options
 **This section only applies to V2.2.0+**
 
+Memory Settings
+* **Partial**: You should no longer manually run this function, because the result of it can never be used. Instead, it will be called internally when required.
+* **None**: Same as Partial.
+
 Suppress Exceptions
 * **True**: `InvalidOperationException` is no longer thrown. Instead, the list of indexed games will be empty.
 
