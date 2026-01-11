@@ -49,4 +49,4 @@ This configures what exceptions the Steam Game Locator should throw, or suppress
 This configures if Steam Game Locator is allowed to index the Steam library or not.
 
 * **True (Default)**: The Steam game library will be indexed. Once indexed, requests to find games will be returned much faster, as will the full list of games. However, the first index may be slow (especially on systems with HDD/USB based Steam libraries, or weirder configurations).
-* **False**: No indexing will take place, and alternative searching methods will be employed for finding games. `getAllGames` will be disabled (Exception thrown, even with _Suppress Exceptions: True_), as returning all of them requires the indexing method to run.
+* **False**: No indexing will take place, and alternative searching methods will be employed for finding games. `getAllGames` and `getGameInfoByName` will be disabled (Exception thrown, even with _Suppress Exceptions: True_), as returning these requires the indexing method to run.
