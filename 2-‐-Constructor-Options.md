@@ -15,12 +15,13 @@ The regular settings are recommend for ease of use. The regular options will be 
 If you like the defaults, then there's no need to pass these through again:
 
 ```c#
-var locator = new SteamGameLocator()
+var locator = new SteamGameLocator() // C#
 ```
 
 In order to configure them, you can create them with `SteamGameLocatorOptions`:
 
 ```c#
+// C#
 var locator = new SteamGameLocator(new SteamGameLocatorOptions {
     MemorySettings = MemorySettings.Partial, 
     SuppressExceptions = true, 
