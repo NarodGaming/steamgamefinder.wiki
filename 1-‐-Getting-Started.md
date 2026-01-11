@@ -32,9 +32,9 @@ Take a look at the [[2 ‐ Constructor Options]] page to see the settings availa
 
 You are now ready to begin locating steam games. Each function has a dedicated page you'll find below.
 
-It's important to note that out of order running of these is handled for you. For example, you can jump straight away to querying a game install without indexing or checking if Steam is installed yourself, though the exceptions thrown mean you'll probably want to at least check if Steam is installed before proceeding.
+It's important to note that out of order running of these is handled for you. For example, you can jump straight away to querying a game install without indexing or checking if Steam is installed yourself, though the exceptions thrown (by default, this is configurable) mean you'll probably want to at least check if Steam is installed before proceeding.
 
-Don't like the built in error throwing? Use [[getAllGames]], it features the bare minimum and you can handle error handling on your own.
+Don't like the built in error throwing? Take a look at the [[2 ‐ Constructor Options]] page, or use [[getAllGames]], as it only throws exceptions at error/critical level.
 
 * [[getIsSteamInstalled]]
 * [[getSteamInstallLocation]]
