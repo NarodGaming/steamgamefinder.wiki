@@ -22,6 +22,12 @@ SteamGameLocator steamGameLocator = new(); // C#
 Dim steamGameLocator as New SteamGameLocator ' VB.NET
 ```
 
+## Configuring options
+
+**This section only applies to V2.2.0+**
+
+Take a look at the [[2 ‐ Constructor Options]] page to see the settings available. You'll also find information on each functions page as to how the settings may change the base functionality.
+
 ## Further usage
 
 You are now ready to begin locating steam games. Each function has a dedicated page you'll find below.
