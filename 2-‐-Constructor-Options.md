@@ -19,6 +19,9 @@ If you like the defaults, then there's no need to pass these through again:
 ```c#
 var locator = new SteamGameLocator() // C#
 ```
+```vb
+Dim locator = New SteamGameLocator() ' VB.NET
+```
 
 In order to configure them, you can create them with `SteamGameLocatorOptions`:
 
@@ -29,6 +32,14 @@ var locator = new SteamGameLocator(new SteamGameLocatorOptions {
     SuppressExceptions = true, 
     ShouldIndexLibrary = false 
 });
+```
+```vb
+' VB.NET
+Dim locator = New SteamGameLocator(New SteamGameLocatorOptions With {
+    .MemorySettings = MemorySettings.Partial,
+    .SuppressExceptions = True,
+    .ShouldIndexLibrary = False
+})
 ```
 
 ## Memory Settings
