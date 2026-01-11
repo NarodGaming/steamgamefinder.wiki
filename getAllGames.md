@@ -39,6 +39,8 @@ Dim allInstalledGames As New List(Of GameStruct) = steamGameLocator.getAllGames(
 ```
 
 ## Additional Notes
+_This advice is specific to V2.1.0 and below_
+
 If no games are installed, you'll get a blank list back, with no exception thrown or error message. This could be a good alternative if you prefer alternative error handling to what I provided, as you can simply check through the information listed as you wish and implement different functionality.
 
 ## Changelog
