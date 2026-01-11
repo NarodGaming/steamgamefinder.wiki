@@ -1,15 +1,25 @@
 # Get all installed Steam games (getAllGames)
 
 ## Summary
-Provides a list of all Steam games installed on the system. If there's no games installed, you'll instead get an empty list. If Steam isn't installed, you'll get an exception.
+Provides a list of all Steam games installed on the system. If there's no games installed, you'll instead get an empty list.
 
 ## Arguments
 None
 
+## Changes with options
+
+Should Index Library
+* **False**: This function will always return `InvalidOperationException`, as it isn't possible to fetch all the games without indexing them.
+
+Memory Settings
+* **Partial**: Games will be re-scanned every time this function is run.
+* **None**: Same as Partial.
+
 ## Possible Exceptions
-* `DirectoryNotFoundException`: See `indexSteamGames`
-* `SecurityException`: See `indexSteamGames`
-* `Exception`: Generic exceptions could be caused by `indexSteamGames` or something else. Open an issue with the stack trace & extra details.
+_Earlier versions of documentation used to show exceptions possible in the stack trace from other functions. This has been removed and instead replaced by the relevant functions you should check._
+* `InvalidOperationException`: Caused by disabling indexing, but still calling this function.
+
+Also check: [[indexSteamGames]]
 
 ## Returns
 `List<GameStruct>`: A list of `GameStruct` containing all the steam games installed.
@@ -30,5 +40,7 @@ Dim allInstalledGames As New List(Of GameStruct) = steamGameLocator.getAllGames(
 If no games are installed, you'll get a blank list back, with no exception thrown or error message. This could be a good alternative if you prefer alternative error handling to what I provided, as you can simply check through the information listed as you wish and implement different functionality.
 
 ## Changelog
+* V2.2.0
+    * Add options
 * V2.1.0
     * Introduced
