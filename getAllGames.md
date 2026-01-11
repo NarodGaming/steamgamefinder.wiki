@@ -8,6 +8,8 @@ None
 
 ## Changes with options
 
+**This section only applies to V2.2.0+**
+
 Should Index Library
 * **False**: This function will always return `InvalidOperationException`, as it isn't possible to fetch all the games without indexing them.
 
