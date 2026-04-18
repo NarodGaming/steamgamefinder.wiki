@@ -19,7 +19,7 @@ Suppress Exceptions
 * **True**: `DirectoryNotFoundException` and `InvalidOperationException` are no longer thrown. Instead, a blank `GameStruct` is returned.
 
 Should Index Library
-* **False**: Any `GameStruct` returned will not return `steamGameID`, because there's no way to know the ID without indexing.
+* **False**: Any `GameStruct` returned will not return `steamGameID`, because there's no way to know the ID without indexing. The game name will also be set as the folder name, rather than it's display name.
 
 ## Possible Exceptions
 _Earlier versions of documentation used to show exceptions possible in the stack trace from other functions. This has been removed and instead replaced by the relevant functions you should check._
